@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#151316">
+<title>Para mi Gatúbela ♡</title>
+<style>
+:root{
+  --red:#d3263d; --deep:#f4e9eb; --paper:#211d22; --pink:#30272d;
+  --line:#63313b; --ink:#f0e4e7; --gold:#b9a0a5;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; color:var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(ellipse at 15% 8%,rgba(190,24,49,.20),transparent 30%),
+    radial-gradient(ellipse at 88% 82%,rgba(190,24,49,.13),transparent 27%),
+    linear-gradient(145deg,#0b0a0c,#191519 55%,#260f16);
+  padding:24px 14px 40px;
+}
+.wrap{max-width:760px;margin:auto}
+.hero,.letter,.closing{
+  background:linear-gradient(145deg,rgba(39,32,38,.98),rgba(25,22,26,.98));
+  border:1px solid #63313b;border-radius:22px;
+  box-shadow:0 14px 38px rgba(0,0,0,.38), inset 0 0 24px rgba(180,25,49,.06);
+}
+.hero{text-align:center;padding:34px 22px 28px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;opacity:.8}
+.hero:before{content:"🦇";left:17px;top:14px;font-size:27px;filter:grayscale(1)}
+.hero:after{content:"♠";right:19px;bottom:10px;color:#d3263d;font-size:35px}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;font:11px Arial,sans-serif;color:#ed6576}
+h1{font-size:clamp(31px,7vw,48px);font-weight:normal;font-style:italic;color:#f5e9ec;margin:14px 0 8px}
+.subtitle{font-size:16px;line-height:1.65;max-width:490px;margin:0 auto;color:#c6b4ba}
+.heart{font-size:25px;color:#e33b50;margin:12px 0}
+.music{
+ display:inline-flex;align-items:center;gap:9px;margin-top:17px;padding:12px 17px;
+ border-radius:999px;text-decoration:none;background:#451923;color:#ffecef;
+ border:1px solid #a72d42;font:13px Arial,sans-serif;transition:.2s
+}
+.music:hover{transform:translateY(-2px);background:#60202e}
+.section-title{text-align:center;font-size:22px;font-weight:normal;font-style:italic;color:#f1dce1;margin:30px 0 15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.envelope{
+  border:1px solid #713442;background:linear-gradient(145deg,#292329,#171418);
+  border-radius:18px;padding:19px 13px;min-height:142px;text-align:center;
+  color:#f5e8eb;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.27);
+  transition:transform .2s,box-shadow .2s;font-family:inherit
+}
+.envelope:hover{transform:translateY(-3px);box-shadow:0 11px 24px rgba(185,29,54,.18)}
+.envelope .icon{font-size:34px;display:block;margin-bottom:9px;filter:grayscale(.35)}
+.envelope strong{display:block;font-size:17px;font-weight:normal;font-style:italic}
+.envelope small{display:block;margin-top:7px;color:#d77b89;font:11px Arial,sans-serif}
+.letter{display:none;margin-top:18px;padding:25px 22px;animation:appear .3s ease}
+.letter.show{display:block}
+.letter h2{font-size:25px;font-weight:normal;font-style:italic;color:#ffb3bf;margin:0 0 14px;text-align:center}
+.letter p{font-size:16px;line-height:1.9;margin:0;white-space:pre-line;color:#f0e4e7}
+.signature{text-align:right;font-style:italic;color:#ef7182;margin-top:18px;font-size:17px}
+.close-btn{display:block;margin:18px auto 0;border:0;background:transparent;color:#ef8795;text-decoration:underline;cursor:pointer;font:13px Arial,sans-serif}
+.closing{margin-top:20px;padding:24px;text-align:center}
+.closing h2{font-weight:normal;font-style:italic;color:#ffb3bf;font-size:25px;margin:0 0 10px}
+.closing p{line-height:1.8;margin:0 auto;max-width:500px;color:#d8c9ce}
+footer{text-align:center;color:#b87b86;font:11px Arial,sans-serif;letter-spacing:1px;margin:24px 0 0}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.envelope{min-height:112px}.hero{padding:30px 17px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Un mensaje de tu Batman ♡</div>
+    <h1>Para mi Gatúbela ♡</h1>
+    <p class="subtitle">Entre sombras, murciélagos y una ciudad de luces rojas…<br>siempre hay un lugar especial para ti.</p>
+    <div class="heart">🦇 ♥ 🐈‍⬛</div>
+    <a class="music" href="https://open.spotify.com/search/Birdie%20Le%C3%B3n%20Larregui" target="_blank" rel="noopener noreferrer">♫ Escuchar “Birdie” — León Larregui</a>
+  </header>
+
+  <h2 class="section-title">Tus archivos secretos, Gatúbela 🦇</h2>
+  <section class="grid" aria-label="Cartitas">
+    <button class="envelope" data-letter="0"><span class="icon">💌</span><strong>Donde comenzó todo</strong><small>Toca para abrir</small></button>
+    <button class="envelope" data-letter="1"><span class="icon">✉️</span><strong>Nuestra primera llamada</strong><small>Toca para abrir</small></button>
+    <button class="envelope" data-letter="2"><span class="icon">💕</span><strong>Aquel primer beso</strong><small>Toca para abrir</small></button>
+    <button class="envelope" data-letter="3"><span class="icon">🌷</span><strong>Lo que siento por ti</strong><small>Toca para abrir</small></button>
+    <button class="envelope" data-letter="4"><span class="icon">✨</span><strong>Lo que sueño contigo</strong><small>Toca para abrir</small></button>
+    <button class="envelope" data-letter="5"><span class="icon">❤️</span><strong>Una última cosita</strong><small>Toca para abrir</small></button>
+  </section>
+
+  <article class="letter" id="letter" aria-live="polite">
+    <h2 id="letterTitle"></h2>
+    <p id="letterText"></p>
+    <div class="signature">Con cariño, tu Batman ♡</div>
+    <button class="close-btn" id="closeLetter">Cerrar cartita</button>
+  </article>
+
+  <section class="closing">
+    <div class="heart">🦇 ♥ 🐈‍⬛</div>
+    <h2>De Batman para su Gatúbela</h2>
+    <p>Gracias por cada momento, cada plática y cada recuerdo bonito. Ojalá podamos seguir escribiendo muchos capítulos juntos, sin dejar de disfrutar cada pequeño momento.</p>
+  </section>
+  <footer>DESDE GOTHAM, CON CARIÑO · TU BATMAN ♡</footer>
+</main>
+
+<script>
+const letters = [
+  {
+    title:"Donde comenzó todo",
+    text:"A veces me pongo a pensar en cómo comenzó todo y todavía me parece muy bonito que nos hayamos conocido aquel día, cuando me iba de pinta en la Mexicana. Yo no sabía que ese momento iba a convertirse en uno de mis recuerdos favoritos. Qué bonito fue coincidir contigo, y qué bonito es que desde entonces hayamos podido compartir tantas cositas. Si pudiera volver a ese día, volvería a elegir ese momento en el que nuestros caminos se cruzaron."
+  },
+  {
+    title:"Nuestra primera llamada",
+    text:"Todavía recuerdo nuestra primera llamada. Quizá para alguien más fue una llamada normal, pero para mí fue especial porque pude escucharte, platicar contigo y conocerte un poquito más. Me gustó compartir ese ratito contigo y darme cuenta de lo mucho que disfrutaba hablar contigo. Hay momentos sencillos que terminan significando muchísimo, y esa llamada es uno de ellos."
+  },
+  {
+    title:"Aquel primer beso",
+    text:"Nuestro primer beso en la Mexicana es un recuerdo que guardo con muchísimo cariño. Fue aquel día que me fui de pinta contigo, cuando también te cargué y compartimos ese momento tan nuestro. Tal vez no imaginábamos cuánto íbamos a recordar ese día, pero yo sé que para mí se volvió algo muy especial. Me gusta pensar en todo lo bonito que hemos vivido desde entonces."
+  },
+  {
+    title:"Lo que siento por ti",
+    text:"Quiero que sepas que te quiero muchísimo, mi niña hermosha. Me encanta poder compartir mis días contigo, escucharte, hacerte reír y conocer cada parte de ti. No quiero que mis palabras se queden solamente en palabras; quiero demostrarte con mis acciones que eres alguien muy importante para mí. Gracias por dejarme formar parte de tu vida y por todos esos detalles que quizá parecen pequeños, pero que yo valoro un montón."
+  },
+  {
+    title:"Lo que sueño contigo",
+    text:"No necesito que todo sea perfecto para querer seguir construyendo algo bonito contigo. Quiero más llamadas, más risas, más abrazos, más paseos y muchos recuerdos que algún día podamos contar. Quiero acompañarte en los días buenos y también escucharte cuando las cosas no salgan como esperabas. Me hace ilusión pensar en todo lo que todavía nos falta vivir."
+  },
+  {
+    title:"Una última cosita",
+    text:"Si llegaste hasta esta última cartita, quiero recordarte algo: eres una persona muy especial para mí. Gracias por ser parte de mi historia y por hacer que tantos momentos tengan un significado diferente. Ojalá cuando leas esto puedas sentir aunque sea un poquito de todo el cariño con el que lo preparé. Te quiero muchísimo, mi niña hermosha.\n\nCon todo mi cariño,\nTu Batman. ♡"
+  }
+];
+const panel=document.getElementById("letter");
+const title=document.getElementById("letterTitle");
+const text=document.getElementById("letterText");
+document.querySelectorAll("[data-letter]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const item=letters[Number(button.dataset.letter)];
+    title.textContent=item.title;
+    text.textContent=item.text;
+    panel.classList.add("show");
+    panel.scrollIntoView({behavior:"smooth",block:"nearest"});
+  });
+});
+document.getElementById("closeLetter").addEventListener("click",()=>{
+  panel.classList.remove("show");
+});
+</script>
+</body>
+</html>
